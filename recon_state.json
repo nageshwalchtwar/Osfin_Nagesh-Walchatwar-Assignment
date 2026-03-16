@@ -1,0 +1,2776 @@
+{
+  "confirmed": {
+    "B0047": {
+      "bank_id": "B0047",
+      "reg_id": "R0047",
+      "confidence": 0.99,
+      "method": "unique_amount",
+      "date_diff": 1,
+      "amount_diff": 0.0,
+      "flag": ""
+    },
+    "B0092": {
+      "bank_id": "B0092",
+      "reg_id": "R0092",
+      "confidence": 0.99,
+      "method": "unique_amount",
+      "date_diff": 1,
+      "amount_diff": 0.0,
+      "flag": ""
+    },
+    "B0015": {
+      "bank_id": "B0015",
+      "reg_id": "R0015",
+      "confidence": 0.99,
+      "method": "unique_amount",
+      "date_diff": 2,
+      "amount_diff": 0.0,
+      "flag": ""
+    },
+    "B0084": {
+      "bank_id": "B0084",
+      "reg_id": "R0084",
+      "confidence": 0.99,
+      "method": "unique_amount",
+      "date_diff": 3,
+      "amount_diff": 0.0,
+      "flag": ""
+    },
+    "B0142": {
+      "bank_id": "B0142",
+      "reg_id": "R0142",
+      "confidence": 0.99,
+      "method": "unique_amount",
+      "date_diff": 3,
+      "amount_diff": 0.0,
+      "flag": ""
+    },
+    "B0251": {
+      "bank_id": "B0251",
+      "reg_id": "R0251",
+      "confidence": 0.99,
+      "method": "unique_amount",
+      "date_diff": 2,
+      "amount_diff": 0.0,
+      "flag": ""
+    },
+    "B0017": {
+      "bank_id": "B0017",
+      "reg_id": "R0017",
+      "confidence": 0.99,
+      "method": "unique_amount",
+      "date_diff": 0,
+      "amount_diff": 0.0,
+      "flag": ""
+    },
+    "B0124": {
+      "bank_id": "B0124",
+      "reg_id": "R0124",
+      "confidence": 0.99,
+      "method": "unique_amount",
+      "date_diff": 2,
+      "amount_diff": 0.0,
+      "flag": ""
+    },
+    "B0184": {
+      "bank_id": "B0184",
+      "reg_id": "R0184",
+      "confidence": 0.99,
+      "method": "unique_amount",
+      "date_diff": 1,
+      "amount_diff": 0.0,
+      "flag": ""
+    },
+    "B0105": {
+      "bank_id": "B0105",
+      "reg_id": "R0105",
+      "confidence": 0.99,
+      "method": "unique_amount",
+      "date_diff": 0,
+      "amount_diff": 0.0,
+      "flag": ""
+    },
+    "B0021": {
+      "bank_id": "B0021",
+      "reg_id": "R0021",
+      "confidence": 0.99,
+      "method": "unique_amount",
+      "date_diff": 1,
+      "amount_diff": 0.0,
+      "flag": ""
+    },
+    "B0120": {
+      "bank_id": "B0120",
+      "reg_id": "R0120",
+      "confidence": 0.99,
+      "method": "unique_amount",
+      "date_diff": 2,
+      "amount_diff": 0.0,
+      "flag": ""
+    },
+    "B0037": {
+      "bank_id": "B0037",
+      "reg_id": "R0037",
+      "confidence": 0.99,
+      "method": "unique_amount",
+      "date_diff": 1,
+      "amount_diff": 0.0,
+      "flag": ""
+    },
+    "B0220": {
+      "bank_id": "B0220",
+      "reg_id": "R0220",
+      "confidence": 0.99,
+      "method": "unique_amount",
+      "date_diff": 0,
+      "amount_diff": 0.0,
+      "flag": ""
+    },
+    "B0038": {
+      "bank_id": "B0038",
+      "reg_id": "R0038",
+      "confidence": 0.99,
+      "method": "unique_amount",
+      "date_diff": 1,
+      "amount_diff": 0.0,
+      "flag": ""
+    },
+    "B0175": {
+      "bank_id": "B0175",
+      "reg_id": "R0175",
+      "confidence": 0.99,
+      "method": "unique_amount",
+      "date_diff": 1,
+      "amount_diff": 0.0,
+      "flag": ""
+    },
+    "B0282": {
+      "bank_id": "B0282",
+      "reg_id": "R0282",
+      "confidence": 0.99,
+      "method": "unique_amount",
+      "date_diff": 4,
+      "amount_diff": 0.0,
+      "flag": ""
+    },
+    "B0025": {
+      "bank_id": "B0025",
+      "reg_id": "R0025",
+      "confidence": 0.99,
+      "method": "unique_amount",
+      "date_diff": 0,
+      "amount_diff": 0.0,
+      "flag": ""
+    },
+    "B0028": {
+      "bank_id": "B0028",
+      "reg_id": "R0028",
+      "confidence": 0.99,
+      "method": "unique_amount",
+      "date_diff": 2,
+      "amount_diff": 0.0,
+      "flag": ""
+    },
+    "B0023": {
+      "bank_id": "B0023",
+      "reg_id": "R0023",
+      "confidence": 0.99,
+      "method": "unique_amount",
+      "date_diff": 0,
+      "amount_diff": 0.0,
+      "flag": ""
+    },
+    "B0165": {
+      "bank_id": "B0165",
+      "reg_id": "R0165",
+      "confidence": 0.99,
+      "method": "unique_amount",
+      "date_diff": 1,
+      "amount_diff": 0.0,
+      "flag": ""
+    },
+    "B0029": {
+      "bank_id": "B0029",
+      "reg_id": "R0029",
+      "confidence": 0.99,
+      "method": "unique_amount",
+      "date_diff": 2,
+      "amount_diff": 0.0,
+      "flag": ""
+    },
+    "B0018": {
+      "bank_id": "B0018",
+      "reg_id": "R0018",
+      "confidence": 0.99,
+      "method": "unique_amount",
+      "date_diff": 0,
+      "amount_diff": 0.0,
+      "flag": ""
+    },
+    "B0042": {
+      "bank_id": "B0042",
+      "reg_id": "R0042",
+      "confidence": 0.99,
+      "method": "unique_amount",
+      "date_diff": 1,
+      "amount_diff": 0.0,
+      "flag": ""
+    },
+    "B0063": {
+      "bank_id": "B0063",
+      "reg_id": "R0063",
+      "confidence": 0.99,
+      "method": "unique_amount",
+      "date_diff": 1,
+      "amount_diff": 0.0,
+      "flag": ""
+    },
+    "B0032": {
+      "bank_id": "B0032",
+      "reg_id": "R0032",
+      "confidence": 0.99,
+      "method": "unique_amount",
+      "date_diff": 0,
+      "amount_diff": 0.0,
+      "flag": ""
+    },
+    "B0050": {
+      "bank_id": "B0050",
+      "reg_id": "R0050",
+      "confidence": 0.99,
+      "method": "unique_amount",
+      "date_diff": 1,
+      "amount_diff": 0.0,
+      "flag": ""
+    },
+    "B0102": {
+      "bank_id": "B0102",
+      "reg_id": "R0102",
+      "confidence": 0.99,
+      "method": "unique_amount",
+      "date_diff": 3,
+      "amount_diff": 0.0,
+      "flag": ""
+    },
+    "B0265": {
+      "bank_id": "B0265",
+      "reg_id": "R0265",
+      "confidence": 0.99,
+      "method": "unique_amount",
+      "date_diff": 2,
+      "amount_diff": 0.0,
+      "flag": ""
+    },
+    "B0230": {
+      "bank_id": "B0230",
+      "reg_id": "R0230",
+      "confidence": 0.99,
+      "method": "unique_amount",
+      "date_diff": 2,
+      "amount_diff": 0.0,
+      "flag": ""
+    },
+    "B0178": {
+      "bank_id": "B0178",
+      "reg_id": "R0178",
+      "confidence": 0.99,
+      "method": "unique_amount",
+      "date_diff": 1,
+      "amount_diff": 0.0,
+      "flag": ""
+    },
+    "B0002": {
+      "bank_id": "B0002",
+      "reg_id": "R0002",
+      "confidence": 0.99,
+      "method": "unique_amount",
+      "date_diff": 1,
+      "amount_diff": 0.0,
+      "flag": ""
+    },
+    "B0186": {
+      "bank_id": "B0186",
+      "reg_id": "R0186",
+      "confidence": 0.99,
+      "method": "unique_amount",
+      "date_diff": 2,
+      "amount_diff": 0.0,
+      "flag": ""
+    },
+    "B0189": {
+      "bank_id": "B0189",
+      "reg_id": "R0189",
+      "confidence": 0.99,
+      "method": "unique_amount",
+      "date_diff": 1,
+      "amount_diff": 0.0,
+      "flag": ""
+    },
+    "B0260": {
+      "bank_id": "B0260",
+      "reg_id": "R0260",
+      "confidence": 0.99,
+      "method": "unique_amount",
+      "date_diff": 1,
+      "amount_diff": 0.0,
+      "flag": ""
+    },
+    "B0083": {
+      "bank_id": "B0083",
+      "reg_id": "R0083",
+      "confidence": 0.99,
+      "method": "unique_amount",
+      "date_diff": 0,
+      "amount_diff": 0.0,
+      "flag": ""
+    },
+    "B0159": {
+      "bank_id": "B0159",
+      "reg_id": "R0159",
+      "confidence": 0.99,
+      "method": "unique_amount",
+      "date_diff": 0,
+      "amount_diff": 0.0,
+      "flag": ""
+    },
+    "B0034": {
+      "bank_id": "B0034",
+      "reg_id": "R0034",
+      "confidence": 0.99,
+      "method": "unique_amount",
+      "date_diff": 1,
+      "amount_diff": 0.0,
+      "flag": ""
+    },
+    "B0198": {
+      "bank_id": "B0198",
+      "reg_id": "R0198",
+      "confidence": 0.99,
+      "method": "unique_amount",
+      "date_diff": 3,
+      "amount_diff": 0.0,
+      "flag": ""
+    },
+    "B0126": {
+      "bank_id": "B0126",
+      "reg_id": "R0126",
+      "confidence": 0.99,
+      "method": "unique_amount",
+      "date_diff": 4,
+      "amount_diff": 0.0,
+      "flag": ""
+    },
+    "B0207": {
+      "bank_id": "B0207",
+      "reg_id": "R0207",
+      "confidence": 0.99,
+      "method": "unique_amount",
+      "date_diff": 5,
+      "amount_diff": 0.0,
+      "flag": ""
+    },
+    "B0001": {
+      "bank_id": "B0001",
+      "reg_id": "R0001",
+      "confidence": 0.99,
+      "method": "unique_amount",
+      "date_diff": 1,
+      "amount_diff": 0.0,
+      "flag": ""
+    },
+    "B0238": {
+      "bank_id": "B0238",
+      "reg_id": "R0238",
+      "confidence": 0.99,
+      "method": "unique_amount",
+      "date_diff": 0,
+      "amount_diff": 0.0,
+      "flag": ""
+    },
+    "B0065": {
+      "bank_id": "B0065",
+      "reg_id": "R0065",
+      "confidence": 0.99,
+      "method": "unique_amount",
+      "date_diff": 0,
+      "amount_diff": 0.0,
+      "flag": ""
+    },
+    "B0291": {
+      "bank_id": "B0291",
+      "reg_id": "R0291",
+      "confidence": 0.99,
+      "method": "unique_amount",
+      "date_diff": 3,
+      "amount_diff": 0.0,
+      "flag": ""
+    },
+    "B0231": {
+      "bank_id": "B0231",
+      "reg_id": "R0231",
+      "confidence": 0.99,
+      "method": "unique_amount",
+      "date_diff": 2,
+      "amount_diff": 0.0,
+      "flag": ""
+    },
+    "B0122": {
+      "bank_id": "B0122",
+      "reg_id": "R0122",
+      "confidence": 0.99,
+      "method": "unique_amount",
+      "date_diff": 1,
+      "amount_diff": 0.0,
+      "flag": ""
+    },
+    "B0125": {
+      "bank_id": "B0125",
+      "reg_id": "R0125",
+      "confidence": 0.99,
+      "method": "unique_amount",
+      "date_diff": 2,
+      "amount_diff": 0.0,
+      "flag": ""
+    },
+    "B0157": {
+      "bank_id": "B0157",
+      "reg_id": "R0157",
+      "confidence": 0.99,
+      "method": "unique_amount",
+      "date_diff": 2,
+      "amount_diff": 0.0,
+      "flag": ""
+    },
+    "B0036": {
+      "bank_id": "B0036",
+      "reg_id": "R0036",
+      "confidence": 0.99,
+      "method": "unique_amount",
+      "date_diff": 1,
+      "amount_diff": 0.0,
+      "flag": ""
+    },
+    "B0133": {
+      "bank_id": "B0133",
+      "reg_id": "R0133",
+      "confidence": 0.99,
+      "method": "unique_amount",
+      "date_diff": 0,
+      "amount_diff": 0.0,
+      "flag": ""
+    },
+    "B0269": {
+      "bank_id": "B0269",
+      "reg_id": "R0269",
+      "confidence": 0.99,
+      "method": "unique_amount",
+      "date_diff": 0,
+      "amount_diff": 0.0,
+      "flag": ""
+    },
+    "B0308": {
+      "bank_id": "B0308",
+      "reg_id": "R0308",
+      "confidence": 0.99,
+      "method": "unique_amount",
+      "date_diff": 3,
+      "amount_diff": 0.0,
+      "flag": ""
+    },
+    "B0173": {
+      "bank_id": "B0173",
+      "reg_id": "R0173",
+      "confidence": 0.99,
+      "method": "unique_amount",
+      "date_diff": 0,
+      "amount_diff": 0.0,
+      "flag": ""
+    },
+    "B0202": {
+      "bank_id": "B0202",
+      "reg_id": "R0202",
+      "confidence": 0.99,
+      "method": "unique_amount",
+      "date_diff": 1,
+      "amount_diff": 0.0,
+      "flag": ""
+    },
+    "B0174": {
+      "bank_id": "B0174",
+      "reg_id": "R0174",
+      "confidence": 0.99,
+      "method": "unique_amount",
+      "date_diff": 0,
+      "amount_diff": 0.0,
+      "flag": ""
+    },
+    "B0244": {
+      "bank_id": "B0244",
+      "reg_id": "R0244",
+      "confidence": 0.99,
+      "method": "unique_amount",
+      "date_diff": 5,
+      "amount_diff": 0.0,
+      "flag": ""
+    },
+    "B0051": {
+      "bank_id": "B0051",
+      "reg_id": "R0051",
+      "confidence": 0.99,
+      "method": "unique_amount",
+      "date_diff": 0,
+      "amount_diff": 0.0,
+      "flag": ""
+    },
+    "B0123": {
+      "bank_id": "B0123",
+      "reg_id": "R0123",
+      "confidence": 0.99,
+      "method": "unique_amount",
+      "date_diff": 0,
+      "amount_diff": 0.0,
+      "flag": ""
+    },
+    "B0081": {
+      "bank_id": "B0081",
+      "reg_id": "R0081",
+      "confidence": 0.99,
+      "method": "unique_amount",
+      "date_diff": 2,
+      "amount_diff": 0.0,
+      "flag": ""
+    },
+    "B0056": {
+      "bank_id": "B0056",
+      "reg_id": "R0056",
+      "confidence": 0.99,
+      "method": "unique_amount",
+      "date_diff": 3,
+      "amount_diff": 0.0,
+      "flag": ""
+    },
+    "B0268": {
+      "bank_id": "B0268",
+      "reg_id": "R0268",
+      "confidence": 0.99,
+      "method": "unique_amount",
+      "date_diff": 4,
+      "amount_diff": 0.0,
+      "flag": ""
+    },
+    "B0187": {
+      "bank_id": "B0187",
+      "reg_id": "R0187",
+      "confidence": 0.99,
+      "method": "unique_amount",
+      "date_diff": 2,
+      "amount_diff": 0.0,
+      "flag": ""
+    },
+    "B0181": {
+      "bank_id": "B0181",
+      "reg_id": "R0181",
+      "confidence": 0.99,
+      "method": "unique_amount",
+      "date_diff": 2,
+      "amount_diff": 0.0,
+      "flag": ""
+    },
+    "B0200": {
+      "bank_id": "B0200",
+      "reg_id": "R0200",
+      "confidence": 0.99,
+      "method": "unique_amount",
+      "date_diff": 3,
+      "amount_diff": 0.0,
+      "flag": ""
+    },
+    "B0303": {
+      "bank_id": "B0303",
+      "reg_id": "R0303",
+      "confidence": 0.99,
+      "method": "unique_amount",
+      "date_diff": 5,
+      "amount_diff": 0.0,
+      "flag": ""
+    },
+    "B0061": {
+      "bank_id": "B0061",
+      "reg_id": "R0061",
+      "confidence": 0.99,
+      "method": "unique_amount",
+      "date_diff": 0,
+      "amount_diff": 0.0,
+      "flag": ""
+    },
+    "B0072": {
+      "bank_id": "B0072",
+      "reg_id": "R0072",
+      "confidence": 0.99,
+      "method": "unique_amount",
+      "date_diff": 1,
+      "amount_diff": 0.0,
+      "flag": ""
+    },
+    "B0288": {
+      "bank_id": "B0288",
+      "reg_id": "R0288",
+      "confidence": 0.99,
+      "method": "unique_amount",
+      "date_diff": 3,
+      "amount_diff": 0.0,
+      "flag": ""
+    },
+    "B0152": {
+      "bank_id": "B0152",
+      "reg_id": "R0152",
+      "confidence": 0.99,
+      "method": "unique_amount",
+      "date_diff": 3,
+      "amount_diff": 0.0,
+      "flag": ""
+    },
+    "B0096": {
+      "bank_id": "B0096",
+      "reg_id": "R0096",
+      "confidence": 0.99,
+      "method": "unique_amount",
+      "date_diff": 2,
+      "amount_diff": 0.0,
+      "flag": ""
+    },
+    "B0258": {
+      "bank_id": "B0258",
+      "reg_id": "R0258",
+      "confidence": 0.99,
+      "method": "unique_amount",
+      "date_diff": 2,
+      "amount_diff": 0.0,
+      "flag": ""
+    },
+    "B0109": {
+      "bank_id": "B0109",
+      "reg_id": "R0109",
+      "confidence": 0.99,
+      "method": "unique_amount",
+      "date_diff": 1,
+      "amount_diff": 0.0,
+      "flag": ""
+    },
+    "B0041": {
+      "bank_id": "B0041",
+      "reg_id": "R0041",
+      "confidence": 0.99,
+      "method": "unique_amount",
+      "date_diff": 3,
+      "amount_diff": 0.0,
+      "flag": ""
+    },
+    "B0245": {
+      "bank_id": "B0245",
+      "reg_id": "R0245",
+      "confidence": 0.99,
+      "method": "unique_amount",
+      "date_diff": 2,
+      "amount_diff": 0.0,
+      "flag": ""
+    },
+    "B0301": {
+      "bank_id": "B0301",
+      "reg_id": "R0301",
+      "confidence": 0.99,
+      "method": "unique_amount",
+      "date_diff": 0,
+      "amount_diff": 0.0,
+      "flag": ""
+    },
+    "B0263": {
+      "bank_id": "B0263",
+      "reg_id": "R0263",
+      "confidence": 0.99,
+      "method": "unique_amount",
+      "date_diff": 2,
+      "amount_diff": 0.0,
+      "flag": ""
+    },
+    "B0158": {
+      "bank_id": "B0158",
+      "reg_id": "R0158",
+      "confidence": 0.99,
+      "method": "unique_amount",
+      "date_diff": 2,
+      "amount_diff": 0.0,
+      "flag": ""
+    },
+    "B0289": {
+      "bank_id": "B0289",
+      "reg_id": "R0289",
+      "confidence": 0.99,
+      "method": "unique_amount",
+      "date_diff": 3,
+      "amount_diff": 0.0,
+      "flag": ""
+    },
+    "B0004": {
+      "bank_id": "B0004",
+      "reg_id": "R0004",
+      "confidence": 0.99,
+      "method": "unique_amount",
+      "date_diff": 2,
+      "amount_diff": 0.0,
+      "flag": ""
+    },
+    "B0140": {
+      "bank_id": "B0140",
+      "reg_id": "R0140",
+      "confidence": 0.99,
+      "method": "unique_amount",
+      "date_diff": 2,
+      "amount_diff": 0.0,
+      "flag": ""
+    },
+    "B0201": {
+      "bank_id": "B0201",
+      "reg_id": "R0201",
+      "confidence": 0.99,
+      "method": "unique_amount",
+      "date_diff": 2,
+      "amount_diff": 0.0,
+      "flag": ""
+    },
+    "B0233": {
+      "bank_id": "B0233",
+      "reg_id": "R0233",
+      "confidence": 0.99,
+      "method": "unique_amount",
+      "date_diff": 0,
+      "amount_diff": 0.0,
+      "flag": ""
+    },
+    "B0020": {
+      "bank_id": "B0020",
+      "reg_id": "R0020",
+      "confidence": 0.99,
+      "method": "unique_amount",
+      "date_diff": 0,
+      "amount_diff": 0.0,
+      "flag": ""
+    },
+    "B0131": {
+      "bank_id": "B0131",
+      "reg_id": "R0131",
+      "confidence": 0.99,
+      "method": "unique_amount",
+      "date_diff": 1,
+      "amount_diff": 0.0,
+      "flag": ""
+    },
+    "B0259": {
+      "bank_id": "B0259",
+      "reg_id": "R0259",
+      "confidence": 0.99,
+      "method": "unique_amount",
+      "date_diff": 2,
+      "amount_diff": 0.0,
+      "flag": ""
+    },
+    "B0276": {
+      "bank_id": "B0276",
+      "reg_id": "R0276",
+      "confidence": 0.99,
+      "method": "unique_amount",
+      "date_diff": 3,
+      "amount_diff": 0.0,
+      "flag": ""
+    },
+    "B0287": {
+      "bank_id": "B0287",
+      "reg_id": "R0287",
+      "confidence": 0.99,
+      "method": "unique_amount",
+      "date_diff": 1,
+      "amount_diff": 0.0,
+      "flag": ""
+    },
+    "B0163": {
+      "bank_id": "B0163",
+      "reg_id": "R0163",
+      "confidence": 0.99,
+      "method": "unique_amount",
+      "date_diff": 0,
+      "amount_diff": 0.0,
+      "flag": ""
+    },
+    "B0080": {
+      "bank_id": "B0080",
+      "reg_id": "R0080",
+      "confidence": 0.99,
+      "method": "unique_amount",
+      "date_diff": 1,
+      "amount_diff": 0.0,
+      "flag": ""
+    },
+    "B0279": {
+      "bank_id": "B0279",
+      "reg_id": "R0279",
+      "confidence": 0.99,
+      "method": "unique_amount",
+      "date_diff": 1,
+      "amount_diff": 0.0,
+      "flag": ""
+    },
+    "B0216": {
+      "bank_id": "B0216",
+      "reg_id": "R0216",
+      "confidence": 0.99,
+      "method": "unique_amount",
+      "date_diff": 4,
+      "amount_diff": 0.0,
+      "flag": ""
+    },
+    "B0223": {
+      "bank_id": "B0223",
+      "reg_id": "R0223",
+      "confidence": 0.99,
+      "method": "unique_amount",
+      "date_diff": 2,
+      "amount_diff": 0.0,
+      "flag": ""
+    },
+    "B0086": {
+      "bank_id": "B0086",
+      "reg_id": "R0086",
+      "confidence": 0.99,
+      "method": "unique_amount",
+      "date_diff": 1,
+      "amount_diff": 0.0,
+      "flag": ""
+    },
+    "B0093": {
+      "bank_id": "B0093",
+      "reg_id": "R0093",
+      "confidence": 0.99,
+      "method": "unique_amount",
+      "date_diff": 1,
+      "amount_diff": 0.0,
+      "flag": ""
+    },
+    "B0010": {
+      "bank_id": "B0010",
+      "reg_id": "R0010",
+      "confidence": 0.99,
+      "method": "unique_amount",
+      "date_diff": 0,
+      "amount_diff": 0.0,
+      "flag": ""
+    },
+    "B0246": {
+      "bank_id": "B0246",
+      "reg_id": "R0246",
+      "confidence": 0.99,
+      "method": "unique_amount",
+      "date_diff": 1,
+      "amount_diff": 0.0,
+      "flag": ""
+    },
+    "B0150": {
+      "bank_id": "B0150",
+      "reg_id": "R0150",
+      "confidence": 0.99,
+      "method": "unique_amount",
+      "date_diff": 0,
+      "amount_diff": 0.0,
+      "flag": ""
+    },
+    "B0180": {
+      "bank_id": "B0180",
+      "reg_id": "R0180",
+      "confidence": 0.99,
+      "method": "unique_amount",
+      "date_diff": 2,
+      "amount_diff": 0.0,
+      "flag": ""
+    },
+    "B0193": {
+      "bank_id": "B0193",
+      "reg_id": "R0193",
+      "confidence": 0.99,
+      "method": "unique_amount",
+      "date_diff": 0,
+      "amount_diff": 0.0,
+      "flag": ""
+    },
+    "B0007": {
+      "bank_id": "B0007",
+      "reg_id": "R0007",
+      "confidence": 0.99,
+      "method": "unique_amount",
+      "date_diff": 1,
+      "amount_diff": 0.0,
+      "flag": ""
+    },
+    "B0071": {
+      "bank_id": "B0071",
+      "reg_id": "R0071",
+      "confidence": 0.99,
+      "method": "unique_amount",
+      "date_diff": 1,
+      "amount_diff": 0.0,
+      "flag": ""
+    },
+    "B0155": {
+      "bank_id": "B0155",
+      "reg_id": "R0155",
+      "confidence": 0.99,
+      "method": "unique_amount",
+      "date_diff": 1,
+      "amount_diff": 0.0,
+      "flag": ""
+    },
+    "B0055": {
+      "bank_id": "B0055",
+      "reg_id": "R0055",
+      "confidence": 0.99,
+      "method": "unique_amount",
+      "date_diff": 0,
+      "amount_diff": 0.0,
+      "flag": ""
+    },
+    "B0111": {
+      "bank_id": "B0111",
+      "reg_id": "R0111",
+      "confidence": 0.99,
+      "method": "unique_amount",
+      "date_diff": 0,
+      "amount_diff": 0.0,
+      "flag": ""
+    },
+    "B0104": {
+      "bank_id": "B0104",
+      "reg_id": "R0104",
+      "confidence": 0.99,
+      "method": "unique_amount",
+      "date_diff": 3,
+      "amount_diff": 0.0,
+      "flag": ""
+    },
+    "B0108": {
+      "bank_id": "B0108",
+      "reg_id": "R0108",
+      "confidence": 0.99,
+      "method": "unique_amount",
+      "date_diff": 0,
+      "amount_diff": 0.0,
+      "flag": ""
+    },
+    "B0221": {
+      "bank_id": "B0221",
+      "reg_id": "R0221",
+      "confidence": 0.99,
+      "method": "unique_amount",
+      "date_diff": 0,
+      "amount_diff": 0.0,
+      "flag": ""
+    },
+    "B0278": {
+      "bank_id": "B0278",
+      "reg_id": "R0278",
+      "confidence": 0.99,
+      "method": "unique_amount",
+      "date_diff": 0,
+      "amount_diff": 0.0,
+      "flag": ""
+    },
+    "B0304": {
+      "bank_id": "B0304",
+      "reg_id": "R0304",
+      "confidence": 0.99,
+      "method": "unique_amount",
+      "date_diff": 4,
+      "amount_diff": 0.0,
+      "flag": ""
+    },
+    "B0213": {
+      "bank_id": "B0213",
+      "reg_id": "R0213",
+      "confidence": 0.99,
+      "method": "unique_amount",
+      "date_diff": 2,
+      "amount_diff": 0.0,
+      "flag": ""
+    },
+    "B0049": {
+      "bank_id": "B0049",
+      "reg_id": "R0049",
+      "confidence": 0.99,
+      "method": "unique_amount",
+      "date_diff": 3,
+      "amount_diff": 0.0,
+      "flag": ""
+    },
+    "B0146": {
+      "bank_id": "B0146",
+      "reg_id": "R0146",
+      "confidence": 0.99,
+      "method": "unique_amount",
+      "date_diff": 2,
+      "amount_diff": 0.0,
+      "flag": ""
+    },
+    "B0094": {
+      "bank_id": "B0094",
+      "reg_id": "R0094",
+      "confidence": 0.99,
+      "method": "unique_amount",
+      "date_diff": 0,
+      "amount_diff": 0.0,
+      "flag": ""
+    },
+    "B0285": {
+      "bank_id": "B0285",
+      "reg_id": "R0285",
+      "confidence": 0.99,
+      "method": "unique_amount",
+      "date_diff": 1,
+      "amount_diff": 0.0,
+      "flag": ""
+    },
+    "B0045": {
+      "bank_id": "B0045",
+      "reg_id": "R0045",
+      "confidence": 0.99,
+      "method": "unique_amount",
+      "date_diff": 1,
+      "amount_diff": 0.0,
+      "flag": ""
+    },
+    "B0192": {
+      "bank_id": "B0192",
+      "reg_id": "R0192",
+      "confidence": 0.99,
+      "method": "unique_amount",
+      "date_diff": 1,
+      "amount_diff": 0.0,
+      "flag": ""
+    },
+    "B0211": {
+      "bank_id": "B0211",
+      "reg_id": "R0211",
+      "confidence": 0.99,
+      "method": "unique_amount",
+      "date_diff": 4,
+      "amount_diff": 0.0,
+      "flag": ""
+    },
+    "B0270": {
+      "bank_id": "B0270",
+      "reg_id": "R0270",
+      "confidence": 0.99,
+      "method": "unique_amount",
+      "date_diff": 4,
+      "amount_diff": 0.0,
+      "flag": ""
+    },
+    "B0274": {
+      "bank_id": "B0274",
+      "reg_id": "R0274",
+      "confidence": 0.99,
+      "method": "unique_amount",
+      "date_diff": 1,
+      "amount_diff": 0.0,
+      "flag": ""
+    },
+    "B0101": {
+      "bank_id": "B0101",
+      "reg_id": "R0101",
+      "confidence": 0.99,
+      "method": "unique_amount",
+      "date_diff": 1,
+      "amount_diff": 0.0,
+      "flag": ""
+    },
+    "B0261": {
+      "bank_id": "B0261",
+      "reg_id": "R0261",
+      "confidence": 0.99,
+      "method": "unique_amount",
+      "date_diff": 1,
+      "amount_diff": 0.0,
+      "flag": ""
+    },
+    "B0090": {
+      "bank_id": "B0090",
+      "reg_id": "R0090",
+      "confidence": 0.99,
+      "method": "unique_amount",
+      "date_diff": 1,
+      "amount_diff": 0.0,
+      "flag": ""
+    },
+    "B0137": {
+      "bank_id": "B0137",
+      "reg_id": "R0137",
+      "confidence": 0.99,
+      "method": "unique_amount",
+      "date_diff": 1,
+      "amount_diff": 0.0,
+      "flag": ""
+    },
+    "B0204": {
+      "bank_id": "B0204",
+      "reg_id": "R0204",
+      "confidence": 0.99,
+      "method": "unique_amount",
+      "date_diff": 1,
+      "amount_diff": 0.0,
+      "flag": ""
+    },
+    "B0098": {
+      "bank_id": "B0098",
+      "reg_id": "R0098",
+      "confidence": 0.99,
+      "method": "unique_amount",
+      "date_diff": 1,
+      "amount_diff": 0.0,
+      "flag": ""
+    },
+    "B0147": {
+      "bank_id": "B0147",
+      "reg_id": "R0147",
+      "confidence": 0.99,
+      "method": "unique_amount",
+      "date_diff": 1,
+      "amount_diff": 0.0,
+      "flag": ""
+    },
+    "B0143": {
+      "bank_id": "B0143",
+      "reg_id": "R0143",
+      "confidence": 0.99,
+      "method": "unique_amount",
+      "date_diff": 0,
+      "amount_diff": 0.0,
+      "flag": ""
+    },
+    "B0172": {
+      "bank_id": "B0172",
+      "reg_id": "R0172",
+      "confidence": 0.99,
+      "method": "unique_amount",
+      "date_diff": 0,
+      "amount_diff": 0.0,
+      "flag": ""
+    },
+    "B0121": {
+      "bank_id": "B0121",
+      "reg_id": "R0121",
+      "confidence": 0.99,
+      "method": "unique_amount",
+      "date_diff": 1,
+      "amount_diff": 0.0,
+      "flag": ""
+    },
+    "B0295": {
+      "bank_id": "B0295",
+      "reg_id": "R0295",
+      "confidence": 0.99,
+      "method": "unique_amount",
+      "date_diff": 0,
+      "amount_diff": 0.0,
+      "flag": ""
+    },
+    "B0203": {
+      "bank_id": "B0203",
+      "reg_id": "R0203",
+      "confidence": 0.99,
+      "method": "unique_amount",
+      "date_diff": 2,
+      "amount_diff": 0.0,
+      "flag": ""
+    },
+    "B0113": {
+      "bank_id": "B0113",
+      "reg_id": "R0113",
+      "confidence": 0.99,
+      "method": "unique_amount",
+      "date_diff": 2,
+      "amount_diff": 0.0,
+      "flag": ""
+    },
+    "B0114": {
+      "bank_id": "B0114",
+      "reg_id": "R0114",
+      "confidence": 0.99,
+      "method": "unique_amount",
+      "date_diff": 1,
+      "amount_diff": 0.0,
+      "flag": ""
+    },
+    "B0182": {
+      "bank_id": "B0182",
+      "reg_id": "R0182",
+      "confidence": 0.99,
+      "method": "unique_amount",
+      "date_diff": 3,
+      "amount_diff": 0.0,
+      "flag": ""
+    },
+    "B0290": {
+      "bank_id": "B0290",
+      "reg_id": "R0290",
+      "confidence": 0.99,
+      "method": "unique_amount",
+      "date_diff": 2,
+      "amount_diff": 0.0,
+      "flag": ""
+    },
+    "B0132": {
+      "bank_id": "B0132",
+      "reg_id": "R0132",
+      "confidence": 0.99,
+      "method": "unique_amount",
+      "date_diff": 1,
+      "amount_diff": 0.0,
+      "flag": ""
+    },
+    "B0235": {
+      "bank_id": "B0235",
+      "reg_id": "R0235",
+      "confidence": 0.99,
+      "method": "unique_amount",
+      "date_diff": 1,
+      "amount_diff": 0.0,
+      "flag": ""
+    },
+    "B0209": {
+      "bank_id": "B0209",
+      "reg_id": "R0209",
+      "confidence": 0.99,
+      "method": "unique_amount",
+      "date_diff": 0,
+      "amount_diff": 0.0,
+      "flag": ""
+    },
+    "B0215": {
+      "bank_id": "B0215",
+      "reg_id": "R0215",
+      "confidence": 0.99,
+      "method": "unique_amount",
+      "date_diff": 1,
+      "amount_diff": 0.0,
+      "flag": ""
+    },
+    "B0100": {
+      "bank_id": "B0100",
+      "reg_id": "R0100",
+      "confidence": 0.99,
+      "method": "unique_amount",
+      "date_diff": 1,
+      "amount_diff": 0.0,
+      "flag": ""
+    },
+    "B0044": {
+      "bank_id": "B0044",
+      "reg_id": "R0044",
+      "confidence": 0.99,
+      "method": "unique_amount",
+      "date_diff": 1,
+      "amount_diff": 0.0,
+      "flag": ""
+    },
+    "B0059": {
+      "bank_id": "B0059",
+      "reg_id": "R0059",
+      "confidence": 0.99,
+      "method": "unique_amount",
+      "date_diff": 1,
+      "amount_diff": 0.0,
+      "flag": ""
+    },
+    "B0264": {
+      "bank_id": "B0264",
+      "reg_id": "R0264",
+      "confidence": 0.99,
+      "method": "unique_amount",
+      "date_diff": 3,
+      "amount_diff": 0.0,
+      "flag": ""
+    },
+    "B0141": {
+      "bank_id": "B0141",
+      "reg_id": "R0141",
+      "confidence": 0.99,
+      "method": "unique_amount",
+      "date_diff": 0,
+      "amount_diff": 0.0,
+      "flag": ""
+    },
+    "B0066": {
+      "bank_id": "B0066",
+      "reg_id": "R0066",
+      "confidence": 0.99,
+      "method": "unique_amount",
+      "date_diff": 2,
+      "amount_diff": 0.0,
+      "flag": ""
+    },
+    "B0196": {
+      "bank_id": "B0196",
+      "reg_id": "R0196",
+      "confidence": 0.99,
+      "method": "unique_amount",
+      "date_diff": 4,
+      "amount_diff": 0.0,
+      "flag": ""
+    },
+    "B0227": {
+      "bank_id": "B0227",
+      "reg_id": "R0227",
+      "confidence": 0.99,
+      "method": "unique_amount",
+      "date_diff": 2,
+      "amount_diff": 0.0,
+      "flag": ""
+    },
+    "B0154": {
+      "bank_id": "B0154",
+      "reg_id": "R0154",
+      "confidence": 0.99,
+      "method": "unique_amount",
+      "date_diff": 1,
+      "amount_diff": 0.0,
+      "flag": ""
+    },
+    "B0040": {
+      "bank_id": "B0040",
+      "reg_id": "R0040",
+      "confidence": 0.99,
+      "method": "unique_amount",
+      "date_diff": 0,
+      "amount_diff": 0.0,
+      "flag": ""
+    },
+    "B0306": {
+      "bank_id": "B0306",
+      "reg_id": "R0306",
+      "confidence": 0.99,
+      "method": "unique_amount",
+      "date_diff": 0,
+      "amount_diff": 0.0,
+      "flag": ""
+    },
+    "B0243": {
+      "bank_id": "B0243",
+      "reg_id": "R0243",
+      "confidence": 0.99,
+      "method": "unique_amount",
+      "date_diff": 5,
+      "amount_diff": 0.0,
+      "flag": ""
+    },
+    "B0058": {
+      "bank_id": "B0058",
+      "reg_id": "R0058",
+      "confidence": 0.99,
+      "method": "unique_amount",
+      "date_diff": 2,
+      "amount_diff": 0.0,
+      "flag": ""
+    },
+    "B0138": {
+      "bank_id": "B0138",
+      "reg_id": "R0138",
+      "confidence": 0.99,
+      "method": "unique_amount",
+      "date_diff": 1,
+      "amount_diff": 0.0,
+      "flag": ""
+    },
+    "B0062": {
+      "bank_id": "B0062",
+      "reg_id": "R0062",
+      "confidence": 0.99,
+      "method": "unique_amount",
+      "date_diff": 1,
+      "amount_diff": 0.0,
+      "flag": ""
+    },
+    "B0024": {
+      "bank_id": "B0024",
+      "reg_id": "R0024",
+      "confidence": 0.99,
+      "method": "unique_amount",
+      "date_diff": 1,
+      "amount_diff": 0.0,
+      "flag": ""
+    },
+    "B0134": {
+      "bank_id": "B0134",
+      "reg_id": "R0134",
+      "confidence": 0.99,
+      "method": "unique_amount",
+      "date_diff": 0,
+      "amount_diff": 0.0,
+      "flag": ""
+    },
+    "B0136": {
+      "bank_id": "B0136",
+      "reg_id": "R0136",
+      "confidence": 0.99,
+      "method": "unique_amount",
+      "date_diff": 0,
+      "amount_diff": 0.0,
+      "flag": ""
+    },
+    "B0144": {
+      "bank_id": "B0144",
+      "reg_id": "R0144",
+      "confidence": 0.99,
+      "method": "unique_amount",
+      "date_diff": 4,
+      "amount_diff": 0.0,
+      "flag": ""
+    },
+    "B0170": {
+      "bank_id": "B0170",
+      "reg_id": "R0170",
+      "confidence": 0.99,
+      "method": "unique_amount",
+      "date_diff": 0,
+      "amount_diff": 0.0,
+      "flag": ""
+    },
+    "B0272": {
+      "bank_id": "B0272",
+      "reg_id": "R0272",
+      "confidence": 0.99,
+      "method": "unique_amount",
+      "date_diff": 2,
+      "amount_diff": 0.0,
+      "flag": ""
+    },
+    "B0033": {
+      "bank_id": "B0033",
+      "reg_id": "R0033",
+      "confidence": 0.99,
+      "method": "unique_amount",
+      "date_diff": 2,
+      "amount_diff": 0.0,
+      "flag": ""
+    },
+    "B0177": {
+      "bank_id": "B0177",
+      "reg_id": "R0177",
+      "confidence": 0.99,
+      "method": "unique_amount",
+      "date_diff": 1,
+      "amount_diff": 0.0,
+      "flag": ""
+    },
+    "B0082": {
+      "bank_id": "B0082",
+      "reg_id": "R0082",
+      "confidence": 0.99,
+      "method": "unique_amount",
+      "date_diff": 1,
+      "amount_diff": 0.0,
+      "flag": ""
+    },
+    "B0128": {
+      "bank_id": "B0128",
+      "reg_id": "R0128",
+      "confidence": 0.99,
+      "method": "unique_amount",
+      "date_diff": 0,
+      "amount_diff": 0.0,
+      "flag": ""
+    },
+    "B0183": {
+      "bank_id": "B0183",
+      "reg_id": "R0183",
+      "confidence": 0.99,
+      "method": "unique_amount",
+      "date_diff": 0,
+      "amount_diff": 0.0,
+      "flag": ""
+    },
+    "B0296": {
+      "bank_id": "B0296",
+      "reg_id": "R0296",
+      "confidence": 0.99,
+      "method": "unique_amount",
+      "date_diff": 5,
+      "amount_diff": 0.0,
+      "flag": ""
+    },
+    "B0149": {
+      "bank_id": "B0149",
+      "reg_id": "R0149",
+      "confidence": 0.99,
+      "method": "unique_amount",
+      "date_diff": 3,
+      "amount_diff": 0.0,
+      "flag": ""
+    },
+    "B0161": {
+      "bank_id": "B0161",
+      "reg_id": "R0161",
+      "confidence": 0.99,
+      "method": "unique_amount",
+      "date_diff": 0,
+      "amount_diff": 0.0,
+      "flag": ""
+    },
+    "B0054": {
+      "bank_id": "B0054",
+      "reg_id": "R0054",
+      "confidence": 0.99,
+      "method": "unique_amount",
+      "date_diff": 1,
+      "amount_diff": 0.0,
+      "flag": ""
+    },
+    "B0085": {
+      "bank_id": "B0085",
+      "reg_id": "R0085",
+      "confidence": 0.99,
+      "method": "unique_amount",
+      "date_diff": 2,
+      "amount_diff": 0.0,
+      "flag": ""
+    },
+    "B0169": {
+      "bank_id": "B0169",
+      "reg_id": "R0169",
+      "confidence": 0.99,
+      "method": "unique_amount",
+      "date_diff": 1,
+      "amount_diff": 0.0,
+      "flag": ""
+    },
+    "B0297": {
+      "bank_id": "B0297",
+      "reg_id": "R0297",
+      "confidence": 0.99,
+      "method": "unique_amount",
+      "date_diff": 1,
+      "amount_diff": 0.0,
+      "flag": ""
+    },
+    "B0005": {
+      "bank_id": "B0005",
+      "reg_id": "R0005",
+      "confidence": 0.99,
+      "method": "unique_amount",
+      "date_diff": 0,
+      "amount_diff": 0.0,
+      "flag": ""
+    },
+    "B0069": {
+      "bank_id": "B0069",
+      "reg_id": "R0069",
+      "confidence": 0.99,
+      "method": "unique_amount",
+      "date_diff": 2,
+      "amount_diff": 0.0,
+      "flag": ""
+    },
+    "B0145": {
+      "bank_id": "B0145",
+      "reg_id": "R0145",
+      "confidence": 0.99,
+      "method": "unique_amount",
+      "date_diff": 3,
+      "amount_diff": 0.0,
+      "flag": ""
+    },
+    "B0162": {
+      "bank_id": "B0162",
+      "reg_id": "R0162",
+      "confidence": 0.99,
+      "method": "unique_amount",
+      "date_diff": 1,
+      "amount_diff": 0.0,
+      "flag": ""
+    },
+    "B0249": {
+      "bank_id": "B0249",
+      "reg_id": "R0249",
+      "confidence": 0.99,
+      "method": "unique_amount",
+      "date_diff": 2,
+      "amount_diff": 0.0,
+      "flag": ""
+    },
+    "B0115": {
+      "bank_id": "B0115",
+      "reg_id": "R0115",
+      "confidence": 0.99,
+      "method": "unique_amount",
+      "date_diff": 0,
+      "amount_diff": 0.0,
+      "flag": ""
+    },
+    "B0089": {
+      "bank_id": "B0089",
+      "reg_id": "R0089",
+      "confidence": 0.99,
+      "method": "unique_amount",
+      "date_diff": 3,
+      "amount_diff": 0.0,
+      "flag": ""
+    },
+    "B0167": {
+      "bank_id": "B0167",
+      "reg_id": "R0167",
+      "confidence": 0.99,
+      "method": "unique_amount",
+      "date_diff": 5,
+      "amount_diff": 0.0,
+      "flag": ""
+    },
+    "B0250": {
+      "bank_id": "B0250",
+      "reg_id": "R0250",
+      "confidence": 0.99,
+      "method": "unique_amount",
+      "date_diff": 1,
+      "amount_diff": 0.0,
+      "flag": ""
+    },
+    "B0218": {
+      "bank_id": "B0218",
+      "reg_id": "R0218",
+      "confidence": 0.99,
+      "method": "unique_amount",
+      "date_diff": 0,
+      "amount_diff": 0.0,
+      "flag": ""
+    },
+    "B0234": {
+      "bank_id": "B0234",
+      "reg_id": "R0234",
+      "confidence": 0.99,
+      "method": "unique_amount",
+      "date_diff": 0,
+      "amount_diff": 0.0,
+      "flag": ""
+    },
+    "B0048": {
+      "bank_id": "B0048",
+      "reg_id": "R0048",
+      "confidence": 0.99,
+      "method": "unique_amount",
+      "date_diff": 0,
+      "amount_diff": 0.0,
+      "flag": ""
+    },
+    "B0075": {
+      "bank_id": "B0075",
+      "reg_id": "R0075",
+      "confidence": 0.99,
+      "method": "unique_amount",
+      "date_diff": 2,
+      "amount_diff": 0.0,
+      "flag": ""
+    },
+    "B0205": {
+      "bank_id": "B0205",
+      "reg_id": "R0205",
+      "confidence": 0.99,
+      "method": "unique_amount",
+      "date_diff": 2,
+      "amount_diff": 0.0,
+      "flag": ""
+    },
+    "B0262": {
+      "bank_id": "B0262",
+      "reg_id": "R0262",
+      "confidence": 0.99,
+      "method": "unique_amount",
+      "date_diff": 3,
+      "amount_diff": 0.0,
+      "flag": ""
+    },
+    "B0219": {
+      "bank_id": "B0219",
+      "reg_id": "R0219",
+      "confidence": 0.99,
+      "method": "unique_amount",
+      "date_diff": 0,
+      "amount_diff": 0.0,
+      "flag": ""
+    },
+    "B0228": {
+      "bank_id": "B0228",
+      "reg_id": "R0228",
+      "confidence": 0.99,
+      "method": "unique_amount",
+      "date_diff": 1,
+      "amount_diff": 0.0,
+      "flag": ""
+    },
+    "B0214": {
+      "bank_id": "B0214",
+      "reg_id": "R0214",
+      "confidence": 0.99,
+      "method": "unique_amount",
+      "date_diff": 1,
+      "amount_diff": 0.0,
+      "flag": ""
+    },
+    "B0248": {
+      "bank_id": "B0248",
+      "reg_id": "R0248",
+      "confidence": 0.99,
+      "method": "unique_amount",
+      "date_diff": 1,
+      "amount_diff": 0.0,
+      "flag": ""
+    },
+    "B0275": {
+      "bank_id": "B0275",
+      "reg_id": "R0275",
+      "confidence": 0.99,
+      "method": "unique_amount",
+      "date_diff": 2,
+      "amount_diff": 0.0,
+      "flag": ""
+    },
+    "B0135": {
+      "bank_id": "B0135",
+      "reg_id": "R0135",
+      "confidence": 0.99,
+      "method": "unique_amount",
+      "date_diff": 2,
+      "amount_diff": 0.0,
+      "flag": ""
+    },
+    "B0070": {
+      "bank_id": "B0070",
+      "reg_id": "R0070",
+      "confidence": 0.99,
+      "method": "unique_amount",
+      "date_diff": 1,
+      "amount_diff": 0.0,
+      "flag": ""
+    },
+    "B0284": {
+      "bank_id": "B0284",
+      "reg_id": "R0284",
+      "confidence": 0.99,
+      "method": "unique_amount",
+      "date_diff": 0,
+      "amount_diff": 0.0,
+      "flag": ""
+    },
+    "B0035": {
+      "bank_id": "B0035",
+      "reg_id": "R0035",
+      "confidence": 0.99,
+      "method": "unique_amount",
+      "date_diff": 1,
+      "amount_diff": 0.0,
+      "flag": ""
+    },
+    "B0079": {
+      "bank_id": "B0079",
+      "reg_id": "R0079",
+      "confidence": 0.99,
+      "method": "unique_amount",
+      "date_diff": 0,
+      "amount_diff": 0.0,
+      "flag": ""
+    },
+    "B0266": {
+      "bank_id": "B0266",
+      "reg_id": "R0266",
+      "confidence": 0.99,
+      "method": "unique_amount",
+      "date_diff": 0,
+      "amount_diff": 0.0,
+      "flag": ""
+    },
+    "B0273": {
+      "bank_id": "B0273",
+      "reg_id": "R0273",
+      "confidence": 0.99,
+      "method": "unique_amount",
+      "date_diff": 2,
+      "amount_diff": 0.0,
+      "flag": ""
+    },
+    "B0095": {
+      "bank_id": "B0095",
+      "reg_id": "R0095",
+      "confidence": 0.99,
+      "method": "unique_amount",
+      "date_diff": 2,
+      "amount_diff": 0.0,
+      "flag": ""
+    },
+    "B0240": {
+      "bank_id": "B0240",
+      "reg_id": "R0240",
+      "confidence": 0.99,
+      "method": "unique_amount",
+      "date_diff": 2,
+      "amount_diff": 0.0,
+      "flag": ""
+    },
+    "B0257": {
+      "bank_id": "B0257",
+      "reg_id": "R0257",
+      "confidence": 0.99,
+      "method": "unique_amount",
+      "date_diff": 2,
+      "amount_diff": 0.0,
+      "flag": ""
+    },
+    "B0016": {
+      "bank_id": "B0016",
+      "reg_id": "R0016",
+      "confidence": 0.99,
+      "method": "unique_amount",
+      "date_diff": 2,
+      "amount_diff": 0.0,
+      "flag": ""
+    },
+    "B0068": {
+      "bank_id": "B0068",
+      "reg_id": "R0068",
+      "confidence": 0.99,
+      "method": "unique_amount",
+      "date_diff": 1,
+      "amount_diff": 0.0,
+      "flag": ""
+    },
+    "B0097": {
+      "bank_id": "B0097",
+      "reg_id": "R0097",
+      "confidence": 0.99,
+      "method": "unique_amount",
+      "date_diff": 1,
+      "amount_diff": 0.0,
+      "flag": ""
+    },
+    "B0293": {
+      "bank_id": "B0293",
+      "reg_id": "R0293",
+      "confidence": 0.99,
+      "method": "unique_amount",
+      "date_diff": 3,
+      "amount_diff": 0.0,
+      "flag": ""
+    },
+    "B0305": {
+      "bank_id": "B0305",
+      "reg_id": "R0305",
+      "confidence": 0.99,
+      "method": "unique_amount",
+      "date_diff": 1,
+      "amount_diff": 0.0,
+      "flag": ""
+    },
+    "B0052": {
+      "bank_id": "B0052",
+      "reg_id": "R0052",
+      "confidence": 0.99,
+      "method": "unique_amount",
+      "date_diff": 5,
+      "amount_diff": 0.0,
+      "flag": ""
+    },
+    "B0283": {
+      "bank_id": "B0283",
+      "reg_id": "R0283",
+      "confidence": 0.99,
+      "method": "unique_amount",
+      "date_diff": 0,
+      "amount_diff": 0.0,
+      "flag": ""
+    },
+    "B0241": {
+      "bank_id": "B0241",
+      "reg_id": "R0241",
+      "confidence": 0.99,
+      "method": "unique_amount",
+      "date_diff": 2,
+      "amount_diff": 0.0,
+      "flag": ""
+    },
+    "B0222": {
+      "bank_id": "B0222",
+      "reg_id": "R0222",
+      "confidence": 0.99,
+      "method": "unique_amount",
+      "date_diff": 1,
+      "amount_diff": 0.0,
+      "flag": ""
+    },
+    "B0171": {
+      "bank_id": "B0171",
+      "reg_id": "R0171",
+      "confidence": 0.99,
+      "method": "unique_amount",
+      "date_diff": 0,
+      "amount_diff": 0.0,
+      "flag": ""
+    },
+    "B0236": {
+      "bank_id": "B0236",
+      "reg_id": "R0236",
+      "confidence": 0.99,
+      "method": "unique_amount",
+      "date_diff": 0,
+      "amount_diff": 0.0,
+      "flag": ""
+    },
+    "B0302": {
+      "bank_id": "B0302",
+      "reg_id": "R0302",
+      "confidence": 0.99,
+      "method": "unique_amount",
+      "date_diff": 4,
+      "amount_diff": 0.0,
+      "flag": ""
+    },
+    "B0060": {
+      "bank_id": "B0060",
+      "reg_id": "R0060",
+      "confidence": 0.99,
+      "method": "unique_amount",
+      "date_diff": 1,
+      "amount_diff": 0.0,
+      "flag": ""
+    },
+    "B0078": {
+      "bank_id": "B0078",
+      "reg_id": "R0078",
+      "confidence": 0.99,
+      "method": "unique_amount",
+      "date_diff": 3,
+      "amount_diff": 0.0,
+      "flag": ""
+    },
+    "B0103": {
+      "bank_id": "B0103",
+      "reg_id": "R0103",
+      "confidence": 0.99,
+      "method": "unique_amount",
+      "date_diff": 1,
+      "amount_diff": 0.0,
+      "flag": ""
+    },
+    "B0280": {
+      "bank_id": "B0280",
+      "reg_id": "R0280",
+      "confidence": 0.99,
+      "method": "unique_amount",
+      "date_diff": 2,
+      "amount_diff": 0.0,
+      "flag": ""
+    },
+    "B0281": {
+      "bank_id": "B0281",
+      "reg_id": "R0281",
+      "confidence": 0.99,
+      "method": "unique_amount",
+      "date_diff": 2,
+      "amount_diff": 0.0,
+      "flag": ""
+    },
+    "B0229": {
+      "bank_id": "B0229",
+      "reg_id": "R0229",
+      "confidence": 0.99,
+      "method": "unique_amount",
+      "date_diff": 0,
+      "amount_diff": 0.0,
+      "flag": ""
+    },
+    "B0019": {
+      "bank_id": "B0019",
+      "reg_id": "R0019",
+      "confidence": 0.99,
+      "method": "unique_amount",
+      "date_diff": 1,
+      "amount_diff": 0.0,
+      "flag": ""
+    },
+    "B0254": {
+      "bank_id": "B0254",
+      "reg_id": "R0254",
+      "confidence": 0.99,
+      "method": "unique_amount",
+      "date_diff": 0,
+      "amount_diff": 0.0,
+      "flag": ""
+    },
+    "B0298": {
+      "bank_id": "B0298",
+      "reg_id": "R0298",
+      "confidence": 0.99,
+      "method": "unique_amount",
+      "date_diff": 0,
+      "amount_diff": 0.0,
+      "flag": ""
+    },
+    "B0237": {
+      "bank_id": "B0237",
+      "reg_id": "R0237",
+      "confidence": 0.99,
+      "method": "unique_amount",
+      "date_diff": 1,
+      "amount_diff": 0.0,
+      "flag": ""
+    },
+    "B0003": {
+      "bank_id": "B0003",
+      "reg_id": "R0003",
+      "confidence": 0.99,
+      "method": "unique_amount",
+      "date_diff": 5,
+      "amount_diff": 0.0,
+      "flag": ""
+    },
+    "B0277": {
+      "bank_id": "B0277",
+      "reg_id": "R0277",
+      "confidence": 0.99,
+      "method": "unique_amount",
+      "date_diff": 2,
+      "amount_diff": 0.0,
+      "flag": ""
+    },
+    "B0129": {
+      "bank_id": "B0129",
+      "reg_id": "R0129",
+      "confidence": 0.99,
+      "method": "unique_amount",
+      "date_diff": 3,
+      "amount_diff": 0.0,
+      "flag": ""
+    },
+    "B0091": {
+      "bank_id": "B0091",
+      "reg_id": "R0091",
+      "confidence": 0.99,
+      "method": "unique_amount",
+      "date_diff": 0,
+      "amount_diff": 0.0,
+      "flag": ""
+    },
+    "B0191": {
+      "bank_id": "B0191",
+      "reg_id": "R0191",
+      "confidence": 0.99,
+      "method": "unique_amount",
+      "date_diff": 1,
+      "amount_diff": 0.0,
+      "flag": ""
+    },
+    "B0046": {
+      "bank_id": "B0046",
+      "reg_id": "R0046",
+      "confidence": 0.99,
+      "method": "unique_amount",
+      "date_diff": 0,
+      "amount_diff": 0.0,
+      "flag": ""
+    },
+    "B0027": {
+      "bank_id": "B0027",
+      "reg_id": "R0027",
+      "confidence": 0.99,
+      "method": "unique_amount",
+      "date_diff": 1,
+      "amount_diff": 0.0,
+      "flag": ""
+    },
+    "B0073": {
+      "bank_id": "B0073",
+      "reg_id": "R0073",
+      "confidence": 0.99,
+      "method": "unique_amount",
+      "date_diff": 0,
+      "amount_diff": 0.0,
+      "flag": ""
+    },
+    "B0053": {
+      "bank_id": "B0053",
+      "reg_id": "R0053",
+      "confidence": 0.99,
+      "method": "unique_amount",
+      "date_diff": 1,
+      "amount_diff": 0.0,
+      "flag": ""
+    },
+    "B0247": {
+      "bank_id": "B0247",
+      "reg_id": "R0247",
+      "confidence": 0.99,
+      "method": "unique_amount",
+      "date_diff": 2,
+      "amount_diff": 0.0,
+      "flag": ""
+    },
+    "B0117": {
+      "bank_id": "B0117",
+      "reg_id": "R0117",
+      "confidence": 0.99,
+      "method": "unique_amount",
+      "date_diff": 3,
+      "amount_diff": 0.0,
+      "flag": ""
+    },
+    "B0106": {
+      "bank_id": "B0106",
+      "reg_id": "R0106",
+      "confidence": 0.99,
+      "method": "unique_amount",
+      "date_diff": 2,
+      "amount_diff": 0.0,
+      "flag": ""
+    },
+    "B0252": {
+      "bank_id": "B0252",
+      "reg_id": "R0252",
+      "confidence": 0.99,
+      "method": "unique_amount",
+      "date_diff": 0,
+      "amount_diff": 0.0,
+      "flag": ""
+    },
+    "B0022": {
+      "bank_id": "B0022",
+      "reg_id": "R0022",
+      "confidence": 0.99,
+      "method": "unique_amount",
+      "date_diff": 2,
+      "amount_diff": 0.0,
+      "flag": ""
+    },
+    "B0099": {
+      "bank_id": "B0099",
+      "reg_id": "R0099",
+      "confidence": 0.99,
+      "method": "unique_amount",
+      "date_diff": 3,
+      "amount_diff": 0.0,
+      "flag": ""
+    },
+    "B0271": {
+      "bank_id": "B0271",
+      "reg_id": "R0271",
+      "confidence": 0.99,
+      "method": "unique_amount",
+      "date_diff": 1,
+      "amount_diff": 0.0,
+      "flag": ""
+    },
+    "B0226": {
+      "bank_id": "B0226",
+      "reg_id": "R0226",
+      "confidence": 0.99,
+      "method": "unique_amount",
+      "date_diff": 0,
+      "amount_diff": 0.0,
+      "flag": ""
+    },
+    "B0190": {
+      "bank_id": "B0190",
+      "reg_id": "R0190",
+      "confidence": 0.99,
+      "method": "unique_amount",
+      "date_diff": 0,
+      "amount_diff": 0.0,
+      "flag": ""
+    },
+    "B0208": {
+      "bank_id": "B0208",
+      "reg_id": "R0208",
+      "confidence": 0.99,
+      "method": "unique_amount",
+      "date_diff": 0,
+      "amount_diff": 0.0,
+      "flag": ""
+    },
+    "B0043": {
+      "bank_id": "B0043",
+      "reg_id": "R0043",
+      "confidence": 0.99,
+      "method": "unique_amount",
+      "date_diff": 2,
+      "amount_diff": 0.0,
+      "flag": ""
+    },
+    "B0012": {
+      "bank_id": "B0012",
+      "reg_id": "R0012",
+      "confidence": 0.99,
+      "method": "unique_amount",
+      "date_diff": 1,
+      "amount_diff": 0.0,
+      "flag": ""
+    },
+    "B0030": {
+      "bank_id": "B0030",
+      "reg_id": "R0030",
+      "confidence": 0.99,
+      "method": "unique_amount",
+      "date_diff": 3,
+      "amount_diff": 0.0,
+      "flag": ""
+    },
+    "B0107": {
+      "bank_id": "B0107",
+      "reg_id": "R0107",
+      "confidence": 0.99,
+      "method": "unique_amount",
+      "date_diff": 0,
+      "amount_diff": 0.0,
+      "flag": ""
+    },
+    "B0057": {
+      "bank_id": "B0057",
+      "reg_id": "R0057",
+      "confidence": 0.99,
+      "method": "unique_amount",
+      "date_diff": 0,
+      "amount_diff": 0.0,
+      "flag": ""
+    },
+    "B0217": {
+      "bank_id": "B0217",
+      "reg_id": "R0217",
+      "confidence": 0.99,
+      "method": "unique_amount",
+      "date_diff": 2,
+      "amount_diff": 0.0,
+      "flag": ""
+    },
+    "B0077": {
+      "bank_id": "B0077",
+      "reg_id": "R0077",
+      "confidence": 0.99,
+      "method": "unique_amount",
+      "date_diff": 1,
+      "amount_diff": 0.0,
+      "flag": ""
+    },
+    "B0300": {
+      "bank_id": "B0300",
+      "reg_id": "R0300",
+      "confidence": 0.99,
+      "method": "unique_amount",
+      "date_diff": 1,
+      "amount_diff": 0.0,
+      "flag": ""
+    },
+    "B0292": {
+      "bank_id": "B0292",
+      "reg_id": "R0292",
+      "confidence": 0.99,
+      "method": "unique_amount",
+      "date_diff": 1,
+      "amount_diff": 0.0,
+      "flag": ""
+    },
+    "B0067": {
+      "bank_id": "B0067",
+      "reg_id": "R0067",
+      "confidence": 0.99,
+      "method": "unique_amount",
+      "date_diff": 2,
+      "amount_diff": 0.0,
+      "flag": ""
+    },
+    "B0148": {
+      "bank_id": "B0148",
+      "reg_id": "R0148",
+      "confidence": 0.99,
+      "method": "unique_amount",
+      "date_diff": 1,
+      "amount_diff": 0.0,
+      "flag": ""
+    },
+    "B0179": {
+      "bank_id": "B0179",
+      "reg_id": "R0179",
+      "confidence": 0.99,
+      "method": "unique_amount",
+      "date_diff": 2,
+      "amount_diff": 0.0,
+      "flag": ""
+    },
+    "B0088": {
+      "bank_id": "B0088",
+      "reg_id": "R0088",
+      "confidence": 0.99,
+      "method": "unique_amount",
+      "date_diff": 1,
+      "amount_diff": 0.0,
+      "flag": ""
+    },
+    "B0197": {
+      "bank_id": "B0197",
+      "reg_id": "R0197",
+      "confidence": 0.99,
+      "method": "unique_amount",
+      "date_diff": 0,
+      "amount_diff": 0.0,
+      "flag": ""
+    },
+    "B0168": {
+      "bank_id": "B0168",
+      "reg_id": "R0168",
+      "confidence": 0.99,
+      "method": "unique_amount",
+      "date_diff": 1,
+      "amount_diff": 0.0,
+      "flag": ""
+    },
+    "B0185": {
+      "bank_id": "B0185",
+      "reg_id": "R0185",
+      "confidence": 0.99,
+      "method": "unique_amount",
+      "date_diff": 2,
+      "amount_diff": 0.0,
+      "flag": ""
+    },
+    "B0199": {
+      "bank_id": "B0199",
+      "reg_id": "R0199",
+      "confidence": 0.99,
+      "method": "unique_amount",
+      "date_diff": 1,
+      "amount_diff": 0.0,
+      "flag": ""
+    },
+    "B0256": {
+      "bank_id": "B0256",
+      "reg_id": "R0256",
+      "confidence": 0.99,
+      "method": "unique_amount",
+      "date_diff": 4,
+      "amount_diff": 0.0,
+      "flag": ""
+    },
+    "B0139": {
+      "bank_id": "B0139",
+      "reg_id": "R0139",
+      "confidence": 0.99,
+      "method": "unique_amount",
+      "date_diff": 0,
+      "amount_diff": 0.0,
+      "flag": ""
+    },
+    "B0267": {
+      "bank_id": "B0267",
+      "reg_id": "R0267",
+      "confidence": 0.99,
+      "method": "unique_amount",
+      "date_diff": 1,
+      "amount_diff": 0.0,
+      "flag": ""
+    },
+    "B0039": {
+      "bank_id": "B0039",
+      "reg_id": "R0039",
+      "confidence": 0.99,
+      "method": "unique_amount",
+      "date_diff": 2,
+      "amount_diff": 0.0,
+      "flag": ""
+    },
+    "B0255": {
+      "bank_id": "B0255",
+      "reg_id": "R0255",
+      "confidence": 0.99,
+      "method": "unique_amount",
+      "date_diff": 0,
+      "amount_diff": 0.0,
+      "flag": ""
+    },
+    "B0224": {
+      "bank_id": "B0224",
+      "reg_id": "R0224",
+      "confidence": 0.99,
+      "method": "unique_amount",
+      "date_diff": 4,
+      "amount_diff": 0.0,
+      "flag": ""
+    },
+    "B0253": {
+      "bank_id": "B0253",
+      "reg_id": "R0253",
+      "confidence": 0.99,
+      "method": "unique_amount",
+      "date_diff": 1,
+      "amount_diff": 0.0,
+      "flag": ""
+    },
+    "B0031": {
+      "bank_id": "B0031",
+      "reg_id": "R0031",
+      "confidence": 0.99,
+      "method": "unique_amount",
+      "date_diff": 3,
+      "amount_diff": 0.0,
+      "flag": ""
+    },
+    "B0151": {
+      "bank_id": "B0151",
+      "reg_id": "R0151",
+      "confidence": 0.99,
+      "method": "unique_amount",
+      "date_diff": 0,
+      "amount_diff": 0.0,
+      "flag": ""
+    },
+    "B0294": {
+      "bank_id": "B0294",
+      "reg_id": "R0294",
+      "confidence": 0.99,
+      "method": "unique_amount",
+      "date_diff": 3,
+      "amount_diff": 0.0,
+      "flag": ""
+    },
+    "B0008": {
+      "bank_id": "B0008",
+      "reg_id": "R0008",
+      "confidence": 0.99,
+      "method": "unique_amount",
+      "date_diff": 2,
+      "amount_diff": 0.0,
+      "flag": ""
+    },
+    "B0166": {
+      "bank_id": "B0166",
+      "reg_id": "R0166",
+      "confidence": 0.99,
+      "method": "unique_amount",
+      "date_diff": 1,
+      "amount_diff": 0.0,
+      "flag": ""
+    },
+    "B0307": {
+      "bank_id": "B0307",
+      "reg_id": "R0307",
+      "confidence": 0.99,
+      "method": "unique_amount",
+      "date_diff": 2,
+      "amount_diff": 0.0,
+      "flag": ""
+    },
+    "B0194": {
+      "bank_id": "B0194",
+      "reg_id": "R0194",
+      "confidence": 0.99,
+      "method": "unique_amount",
+      "date_diff": 2,
+      "amount_diff": 0.0,
+      "flag": ""
+    },
+    "B0116": {
+      "bank_id": "B0116",
+      "reg_id": "R0116",
+      "confidence": 0.99,
+      "method": "unique_amount",
+      "date_diff": 2,
+      "amount_diff": 0.0,
+      "flag": ""
+    },
+    "B0212": {
+      "bank_id": "B0212",
+      "reg_id": "R0212",
+      "confidence": 0.99,
+      "method": "unique_amount",
+      "date_diff": 2,
+      "amount_diff": 0.0,
+      "flag": ""
+    },
+    "B0013": {
+      "bank_id": "B0013",
+      "reg_id": "R0013",
+      "confidence": 0.99,
+      "method": "unique_amount",
+      "date_diff": 3,
+      "amount_diff": 0.0,
+      "flag": ""
+    },
+    "B0014": {
+      "bank_id": "B0014",
+      "reg_id": "R0014",
+      "confidence": 0.99,
+      "method": "unique_amount",
+      "date_diff": 2,
+      "amount_diff": 0.0,
+      "flag": ""
+    },
+    "B0112": {
+      "bank_id": "B0112",
+      "reg_id": "R0112",
+      "confidence": 0.99,
+      "method": "unique_amount",
+      "date_diff": 2,
+      "amount_diff": 0.0,
+      "flag": ""
+    },
+    "B0009": {
+      "bank_id": "B0009",
+      "reg_id": "R0009",
+      "confidence": 0.99,
+      "method": "unique_amount",
+      "date_diff": 2,
+      "amount_diff": 0.0,
+      "flag": ""
+    },
+    "B0210": {
+      "bank_id": "B0210",
+      "reg_id": "R0210",
+      "confidence": 0.99,
+      "method": "unique_amount",
+      "date_diff": 0,
+      "amount_diff": 0.0,
+      "flag": ""
+    },
+    "B0119": {
+      "bank_id": "B0119",
+      "reg_id": "R0119",
+      "confidence": 0.99,
+      "method": "unique_amount",
+      "date_diff": 4,
+      "amount_diff": 0.0,
+      "flag": ""
+    },
+    "B0156": {
+      "bank_id": "B0156",
+      "reg_id": "R0156",
+      "confidence": 0.99,
+      "method": "unique_amount",
+      "date_diff": 4,
+      "amount_diff": 0.0,
+      "flag": ""
+    },
+    "B0087": {
+      "bank_id": "B0087",
+      "reg_id": "R0087",
+      "confidence": 0.99,
+      "method": "unique_amount",
+      "date_diff": 1,
+      "amount_diff": 0.0,
+      "flag": ""
+    },
+    "B0130": {
+      "bank_id": "B0130",
+      "reg_id": "R0130",
+      "confidence": 0.99,
+      "method": "unique_amount",
+      "date_diff": 0,
+      "amount_diff": 0.0,
+      "flag": ""
+    },
+    "B0286": {
+      "bank_id": "B0286",
+      "reg_id": "R0286",
+      "confidence": 1.0,
+      "method": "svd",
+      "date_diff": 4,
+      "amount_diff": 0.02,
+      "flag": ""
+    },
+    "B0026": {
+      "bank_id": "B0026",
+      "reg_id": "R0006",
+      "confidence": 1.0,
+      "method": "svd",
+      "date_diff": 20,
+      "amount_diff": 21.56,
+      "flag": "date_diff=20d exceeds 7d threshold | amount_diff=21.56"
+    },
+    "B0299": {
+      "bank_id": "B0299",
+      "reg_id": "R0299",
+      "confidence": 0.955,
+      "method": "svd",
+      "date_diff": 1,
+      "amount_diff": 0.02,
+      "flag": ""
+    },
+    "B0074": {
+      "bank_id": "B0074",
+      "reg_id": "R0074",
+      "confidence": 0.933,
+      "method": "svd",
+      "date_diff": 5,
+      "amount_diff": 0.02,
+      "flag": ""
+    },
+    "B0242": {
+      "bank_id": "B0242",
+      "reg_id": "R0110",
+      "confidence": 0.926,
+      "method": "svd",
+      "date_diff": 338,
+      "amount_diff": 26.09,
+      "flag": "date_diff=338d exceeds 7d threshold | amount_diff=26.09"
+    },
+    "B0239": {
+      "bank_id": "B0239",
+      "reg_id": "R0153",
+      "confidence": 0.926,
+      "method": "svd",
+      "date_diff": 303,
+      "amount_diff": 1.65,
+      "flag": "date_diff=303d exceeds 7d threshold | amount_diff=1.65"
+    },
+    "B0225": {
+      "bank_id": "B0225",
+      "reg_id": "R0188",
+      "confidence": 0.9216,
+      "method": "svd",
+      "date_diff": 174,
+      "amount_diff": 29.8,
+      "flag": "date_diff=174d exceeds 7d threshold | amount_diff=29.80"
+    },
+    "B0006": {
+      "bank_id": "B0006",
+      "reg_id": "R0026",
+      "confidence": 0.9205,
+      "method": "svd",
+      "date_diff": -20,
+      "amount_diff": 21.6,
+      "flag": "date_diff=-20d exceeds 7d threshold | amount_diff=21.60"
+    },
+    "B0232": {
+      "bank_id": "B0232",
+      "reg_id": "R0232",
+      "confidence": 0.9192,
+      "method": "svd",
+      "date_diff": 1,
+      "amount_diff": 0.0,
+      "flag": ""
+    },
+    "B0064": {
+      "bank_id": "B0064",
+      "reg_id": "R0064",
+      "confidence": 0.9192,
+      "method": "svd",
+      "date_diff": 0,
+      "amount_diff": 0.0,
+      "flag": ""
+    },
+    "B0206": {
+      "bank_id": "B0206",
+      "reg_id": "R0076",
+      "confidence": 0.9024,
+      "method": "svd",
+      "date_diff": 197,
+      "amount_diff": 87.81,
+      "flag": "date_diff=197d exceeds 7d threshold | amount_diff=87.81"
+    },
+    "B0153": {
+      "bank_id": "B0153",
+      "reg_id": "R0176",
+      "confidence": 0.9024,
+      "method": "svd",
+      "date_diff": -101,
+      "amount_diff": 135.38,
+      "flag": "date_diff=-101d exceeds 7d threshold | amount_diff=135.38"
+    },
+    "B0127": {
+      "bank_id": "B0127",
+      "reg_id": "R0127",
+      "confidence": 0.8172,
+      "method": "svd",
+      "date_diff": 1,
+      "amount_diff": 0.05,
+      "flag": "amount_diff=0.05"
+    },
+    "B0160": {
+      "bank_id": "B0160",
+      "reg_id": "R0164",
+      "confidence": 0.796,
+      "method": "svd",
+      "date_diff": 126,
+      "amount_diff": 87.79,
+      "flag": "date_diff=126d exceeds 7d threshold | amount_diff=87.79"
+    },
+    "B0076": {
+      "bank_id": "B0076",
+      "reg_id": "R0225",
+      "confidence": 0.796,
+      "method": "svd",
+      "date_diff": -124,
+      "amount_diff": 43.97,
+      "flag": "date_diff=-124d exceeds 7d threshold | amount_diff=43.97"
+    },
+    "B0110": {
+      "bank_id": "B0110",
+      "reg_id": "R0242",
+      "confidence": 0.7897,
+      "method": "svd",
+      "date_diff": -332,
+      "amount_diff": 26.11,
+      "flag": "date_diff=-332d exceeds 7d threshold | amount_diff=26.11"
+    },
+    "B0011": {
+      "bank_id": "B0011",
+      "reg_id": "R0011",
+      "confidence": 0.7298,
+      "method": "svd",
+      "date_diff": 1,
+      "amount_diff": 0.0,
+      "flag": ""
+    },
+    "B0118": {
+      "bank_id": "B0118",
+      "reg_id": "R0195",
+      "confidence": 0.53,
+      "method": "svd",
+      "date_diff": 43,
+      "amount_diff": 71.92,
+      "flag": "date_diff=43d exceeds 7d threshold | amount_diff=71.92"
+    },
+    "B0188": {
+      "bank_id": "B0188",
+      "reg_id": "R0118",
+      "confidence": 0.6846,
+      "method": "svd",
+      "date_diff": -260,
+      "amount_diff": 107.25,
+      "flag": "date_diff=-260d exceeds 7d threshold | amount_diff=107.25"
+    },
+    "B0176": {
+      "bank_id": "B0176",
+      "reg_id": "R0160",
+      "confidence": 0.6846,
+      "method": "svd",
+      "date_diff": -207,
+      "amount_diff": 28.91,
+      "flag": "date_diff=-207d exceeds 7d threshold | amount_diff=28.91"
+    },
+    "B0195": {
+      "bank_id": "B0195",
+      "reg_id": "R0206",
+      "confidence": 0.6517,
+      "method": "svd",
+      "date_diff": -21,
+      "amount_diff": 66.66,
+      "flag": "date_diff=-21d exceeds 7d threshold | amount_diff=66.66"
+    },
+    "B0164": {
+      "bank_id": "B0164",
+      "reg_id": "R0239",
+      "confidence": 0.3918,
+      "method": "svd",
+      "date_diff": -113,
+      "amount_diff": 20.31,
+      "flag": "date_diff=-113d exceeds 7d threshold | amount_diff=20.31"
+    }
+  }
+}
